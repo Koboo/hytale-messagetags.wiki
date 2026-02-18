@@ -31,7 +31,7 @@ dependencies {
 </dependency>
 ````
 
-## Add Plugin Dependency
+### Add Plugin Dependency
 
 **In your manifest:**
 ``manifest.json``
