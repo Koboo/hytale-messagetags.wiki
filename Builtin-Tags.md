@@ -18,7 +18,7 @@ There are several builtin tags, which can be used out of box!
 
 ![IMG](https://i.imgur.com/rU1fuLj.png)
 
-#### Tags:
+**Tags:**
 
 ````html
 <strong>Hello World!</strong>
@@ -32,7 +32,7 @@ There are several builtin tags, which can be used out of box!
 
 ![IMG](https://i.imgur.com/U6XmuoD.png)
 
-#### Tags:
+**Tags:**
 
 ````html
 <underlined>Hello World!</underlined>
@@ -46,7 +46,7 @@ _Preview: Hello World!_
 
 ![IMG](https://i.imgur.com/YYa9ca1.png)
 
-#### Tags:
+**Tags:**
 
 ````html
 <italic>Hello World!</italic>
@@ -60,7 +60,7 @@ _Preview: Hello World!_
 
 ![IMG](https://i.imgur.com/9IUGbC6.png)
 
-#### Tags:
+**Tags:**
 
 ````html
 <monospaced>Hello World!</monospaced>
@@ -74,7 +74,7 @@ Applies the color to the text.
 
 ![IMG](https://i.imgur.com/5Yyyjo6.png)
 
-#### Tags:
+**Tags:**
 
 ````html
 <color:COLOR>Hello World!</color>
@@ -86,11 +86,11 @@ Applies the color to the text.
 <COLOR>Hello World!
 ````
 
-#### Arguments:
+**Arguments:**
 
 - `COLOR` — Any valid color ([Support Color Format](#-supported-color-formats))
 
-#### Notes:
+**Notes**
 
 - Dynamic colors have no closing tag
 - Close dynamic colors by using the ``<r/>`` tag or ``<reset/>``
@@ -101,7 +101,7 @@ Inserts a new line break using `\n`
 
 ![IMG](https://i.imgur.com/0jpsgDy.png)
 
-#### Tags:
+**Tags:**
 
 ````html
 <linebreak/>
@@ -114,14 +114,14 @@ Inserts a new line break using `\n`
 
 ![IMG](https://i.imgur.com/vnAX7Yo.png)
 
-#### Tags:
+**Tags:**
 
 ````html
 <link:URL>Hello World!</link>
 <url:URL>Hello World!</url>
 ````
 
-#### Arguments:
+**Arguments**
 
 - `URL` — Any valid URL
 
@@ -131,7 +131,7 @@ Closes any unclosed styles and tags.
 
 ![IMG](https://i.imgur.com/OADPDqk.png)
 
-#### Tags:
+**Tags:**
 
 ````html
 <reset/>
@@ -144,18 +144,18 @@ Inserts the message from the resource files translations based on the given tran
 
 ![IMG](https://i.imgur.com/gz8eVYG.png)
 
-#### Tags:
+**Tags:**
 
 ````html
 <translation:TRANSLATION_KEY/>
 <lang:TRANSLATION_KEY/>
 ````
 
-#### Arguments:
+**Arguments:**
 
 - `TRANSLATION_KEY` — Any valid resource file translation
 
-#### Notes:
+**Notes:**
 
 - Translations don't support gradients because the actual text gets parsed by the client.
 
@@ -165,14 +165,14 @@ Adds the gradient to the following text.
 
 ![IMG](https://i.imgur.com/GmgzGz3.png)
 
-#### Tags:
+**Tags:**
 
 ````html
 <gradient:COLOR:COLOR:COLOR>Hello World!</gradient>
 <grnt:COLOR:COLOR:COLOR>Hello World!</grnt>
 ````
 
-#### Arguments:
+**Arguments:**
 
 - `COLOR` — Any valid color ([Support Color Format](#-supported-color-formats))
 
@@ -182,14 +182,14 @@ Adds the transition to the following text.
 
 ![IMG](https://i.imgur.com/exwSw76.png)
 
-#### Tags:
+**Tags:**
 
 ````html
 <transition:COLOR:COLOR:COLOR:PHASE>Hello World!</transition>
 <trnsn:COLOR:COLOR:COLOR:PHASE>Hello World!</trnsn>
 ````
 
-#### Arguments:
+**Arguments:**
 
 - `COLOR` — Any valid color format ([Support Color Format](#-supported-color-formats))
 - `PHASE` — A number between 0 and 1
