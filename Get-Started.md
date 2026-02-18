@@ -15,7 +15,7 @@ It's available as:
 - Hytale plugin (Just install and run!)
 - Java library  (Integrate into your own plugin!)
 
-## Links
+**Links and references**
 
 - [GitHub](https://github.com/Koboo/hytale-messagetags)
 - [CurseForge](https://www.curseforge.com/hytale/mods/messagetags)
