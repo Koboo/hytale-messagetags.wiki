@@ -18,7 +18,6 @@ This library can support 2 different color formats. You can describe a color in 
 
 The builtin named color represents the legacy color codes from Minecraft.
 
-
 | Name        | ColorCode | Hexcode |
 |-------------|-----------|---------|
 | Black       | 0         | #000000 |
