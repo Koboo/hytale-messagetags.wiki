@@ -1,4 +1,4 @@
-### Downloads
+### Download
 
 - [CurseForge Files](https://www.curseforge.com/hytale/mods/messagetags/files/all)
 - [GitHub Releases](https://github.com/Koboo/hytale-messagetags/releases)
@@ -10,14 +10,14 @@
 You don't have to add any **new repositories**! 
 It's hosted on [maven central](https://central.sonatype.com/artifact/eu.koboo/messagetags-api/1.2.0).
 
-** In gradle:**
+**In gradle:** ``build.gradle.kts``
 ````kotlin
 dependencies {
     compileOnly("eu.koboo:messagetags-api:1.2.0")
 }
 ````
 
-**In maven:**
+**In maven:** ``pom.xml``
 ```xml
 <dependency>
     <groupId>eu.koboo</groupId>
