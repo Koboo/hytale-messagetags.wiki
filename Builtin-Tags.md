@@ -88,7 +88,7 @@ Applies the color to the text.
 
 **Arguments:**
 
-- `COLOR` — Any valid color ([Support Color Format](#-supported-color-formats))
+- `COLOR` — Any valid color ([Supported Color Format](https://github.com/Koboo/hytale-messagetags/wiki/Supported-Color-Formats))
 
 **Notes**
 
@@ -174,7 +174,7 @@ Adds the gradient to the following text.
 
 **Arguments:**
 
-- `COLOR` — Any valid color ([Support Color Format](#-supported-color-formats))
+- `COLOR` — Any valid color ([Supported Color Format](https://github.com/Koboo/hytale-messagetags/wiki/Supported-Color-Formats))
 
 ## Color Transitions
 
@@ -191,5 +191,5 @@ Adds the transition to the following text.
 
 **Arguments:**
 
-- `COLOR` — Any valid color format ([Support Color Format](#-supported-color-formats))
+- `COLOR` — Any valid color format ([Supported Color Format](https://github.com/Koboo/hytale-messagetags/wiki/Supported-Color-Formats))
 - `PHASE` — A number between 0 and 1
