@@ -1,5 +1,5 @@
 ![IMG](https://img.shields.io/maven-central/v/eu.koboo/messagetags-api?label=messagetags-api&color=green&logo=apachemaven)
-![IMG]_(https://img.shields.io/maven-central/v/eu.koboo/messagetags-plugin?label=messagetags-plugin&color=green&logo=apachemaven)_
+![IMG](https://img.shields.io/maven-central/v/eu.koboo/messagetags-plugin?label=messagetags-plugin&color=green&logo=apachemaven)_
 
 ![IMG](https://img.shields.io/curseforge/dt/1458950?logo=curseforge&label=downloads)
 ![IMG](https://img.shields.io/discord/1021053609359708211?logo=discord)
