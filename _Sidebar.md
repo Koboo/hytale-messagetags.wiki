@@ -1,0 +1,7 @@
+- [Home](https://github.com/Koboo/hytale-messagetags/wiki)
+- [Installation (Library)](https://github.com/Koboo/hytale-messagetags/wiki/Installation-(Library))
+- [Installation (Plugin)](https://github.com/Koboo/hytale-messagetags/wiki/Installation-(Plugin))
+- [Tag Format](https://github.com/Koboo/hytale-messagetags/wiki/Tag-Format)
+- [Builtin Tags](https://github.com/Koboo/hytale-messagetags/wiki/Builtin-Tags)
+- [Supported Color Formats](https://github.com/Koboo/hytale-messagetags/wiki/Supported-Color-Formats)
+- [API Examples](https://github.com/Koboo/hytale-messagetags/wiki/API-Examples)
